@@ -1,0 +1,48 @@
+/* css/gallery.css */
+.gallery-section { padding:120px 64px; position:relative; overflow:hidden; }
+.gallery-inner { max-width:1200px; margin:0 auto; }
+
+/* Asymmetric CSS Grid layout */
+.gallery-grid {
+  display:grid;
+  grid-template-columns:repeat(12,1fr);
+  grid-template-rows:280px 280px;
+  gap:12px; margin-top:60px;
+  border-radius:8px; overflow:hidden;
+}
+
+/* Each cell */
+.g-item { position:relative; overflow:hidden; cursor:pointer; border-radius:2px; }
+
+/* Large: spans left col (5 cols), both rows */
+.g-item.g-large { grid-column:span 5; grid-row:span 2; }
+
+/* Wide: spans 2 cols */
+.g-item.g-wide  { grid-column:span 7; }
+
+/* Default items */
+.g-item:not(.g-large):not(.g-wide) { grid-column:span 3; }
+
+/* Slight 3D lift on hover */
+.g-item {
+  transform-style:preserve-3d;
+  transition:transform 0.4s ease, box-shadow 0.4s ease;
+}
+.g-item:hover { transform:scale(1.02); box-shadow:0 20px 60px rgba(0,0,0,0.6); z-index:2; }
+
+/* Image zoom on hover */
+.g-item img {
+  transition:transform 0.6s ease;
+  filter:brightness(0.82) saturate(1.1);
+}
+.g-item:hover img { transform:scale(1.08); filter:brightness(1) saturate(1.2); }
+
+/* Overlay label that fades in */
+.g-overlay {
+  position:absolute; inset:0;
+  background:linear-gradient(to top,rgba(14,10,6,0.82) 0%,transparent 55%);
+  display:flex; align-items:flex-end; padding:18px;
+  opacity:0; transition:opacity 0.35s ease;
+}
+.g-item:hover .g-overlay { opacity:1; }
+.g-label { color:var(--text-cream); font-size:0.82rem; font-weight:700; letter-spacing:1px; }

@@ -1,0 +1,37 @@
+/* ================================================
+   css/variables.css
+   
+   The entire visual identity lives here.
+   Change ONE variable to retheme the whole site.
+   
+   Design: Dark Malvani — charcoal + fire saffron
+================================================ */
+:root {
+  /* Fire Palette */
+  --fire:        #e8420a;
+  --fire-dark:   #b83208;
+  --saffron:     #f5a623;
+  --gold:        #d4a017;
+  --gold-light:  #f0c040;
+  --crimson:     #8b1a1a;
+
+  /* Dark Backgrounds */
+  --deep:        #0e0a06;   /* darkest — body bg */
+  --dark:        #1a1208;   /* section bg */
+  --dark-mid:    #241a0c;
+  --dark-card:   #1e150a;   /* card bg */
+
+  /* Text */
+  --text-cream:  #f0e6cc;
+  --text-warm:   #c8a87a;
+  --text-dim:    #7a6248;
+
+  /* Greens for veg indicator */
+  --green:       #2d5a27;
+  --green-lt:    #4a8c42;
+
+  /* Shared radius & shadows */
+  --radius:      6px;
+  --shadow-fire: 0 8px 30px rgba(232,66,10,0.35);
+  --shadow-dark: 0 20px 60px rgba(0,0,0,0.5);
+}

@@ -1,0 +1,101 @@
+/* css/responsive.css
+   All mobile and tablet overrides in one file.
+   @media means "apply only when screen ≤ this width"
+*/
+
+/* ---- TABLET (≤ 1024px) ---- */
+@media (max-width:1024px) {
+  .story-grid     { grid-template-columns:1fr; }
+  .story-img-3d   { height:380px; transform:none; }
+  .story-img-3d:hover { transform:none; }
+  .story-text     { padding-left:0; }
+
+  .thali-feature  { grid-template-columns:1fr; }
+
+  .gallery-grid   {
+    grid-template-columns:1fr 1fr;
+    grid-template-rows:auto;
+  }
+  .g-item.g-large { grid-column:span 2; grid-row:span 1; height:280px; }
+  .g-item.g-wide  { grid-column:span 2; height:220px; }
+  .g-item:not(.g-large):not(.g-wide) { grid-column:span 1; height:200px; }
+
+  .menu-panel.active { grid-template-columns:1fr; }
+
+  .ambiance-grid  { grid-template-columns:1fr 1fr; }
+
+  .contact-inner  { grid-template-columns:1fr; gap:56px; }
+
+  .footer-grid    { grid-template-columns:1fr 1fr; gap:32px; }
+}
+
+/* ---- MOBILE (≤ 768px) ---- */
+@media (max-width:768px) {
+  /* Navbar */
+  .navbar { padding:18px 28px; }
+  .navbar.scrolled { padding:14px 28px; }
+  .nav-links { display:none; }
+  .hamburger { display:flex; }
+
+  /* Full-screen mobile nav overlay */
+  .nav-links.open {
+    display:flex; flex-direction:column;
+    position:fixed; top:0; left:0; right:0; bottom:0;
+    background:rgba(14,10,6,0.98);
+    backdrop-filter:blur(20px);
+    padding:100px 40px;
+    gap:28px; z-index:999;
+  }
+  .nav-links.open a {
+    font-size:1.8rem;
+    font-family:'Yatra One',sans-serif;
+    color:var(--text-cream) !important;
+    letter-spacing:1px;
+  }
+  .nav-links.open .nav-book { display:none; }
+
+  /* Sections padding reduced on mobile */
+  .story, .menu-section, .gallery-section,
+  .ambiance, .reviews-section, .contact-section { padding:80px 24px; }
+  .footer { padding:48px 24px 32px; }
+
+  /* Stats */
+  .stats-strip { grid-template-columns:repeat(2,1fr); }
+
+  /* Story */
+  .story-highlights { flex-direction:column; }
+
+  /* Menu */
+  .menu-tabs { flex-wrap:nowrap; overflow-x:auto; }
+
+  /* Gallery */
+  .gallery-grid { grid-template-columns:1fr; grid-template-rows:auto; }
+  .g-item.g-large,
+  .g-item.g-wide { grid-column:span 1; height:240px; }
+
+  /* Ambiance */
+  .ambiance-grid { grid-template-columns:1fr; }
+  .ambiance-card { height:300px; }
+
+  /* Form */
+  .form-row { grid-template-columns:1fr; }
+  .res-form { padding:28px 20px; }
+
+  /* Footer */
+  .footer-grid { grid-template-columns:1fr; gap:28px; }
+  .footer-bottom { flex-direction:column; gap:10px; text-align:center; }
+
+  /* Disable custom cursor on touch devices */
+  body { cursor:auto; }
+  .cursor, .cursor-ring { display:none; }
+}
+
+/* ---- SMALL MOBILE (≤ 480px) ---- */
+@media (max-width:480px) {
+  .hero-title { font-size:3rem; }
+  .hero-btns  { flex-direction:column; align-items:center; }
+  .stats-strip { grid-template-columns:1fr 1fr; }
+  .stat-number { font-size:2.2rem; }
+  .thali-feature { padding:28px 20px; }
+  .contact-title { font-size:2.2rem; }
+}

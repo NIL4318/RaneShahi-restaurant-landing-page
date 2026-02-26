@@ -1,0 +1,29 @@
+/* ================================================
+   css/cursor.css
+   Custom saffron cursor that replaces the default.
+   JS (cursor.js) moves these elements with the mouse.
+================================================ */
+
+/* The small solid dot */
+.cursor {
+  width:12px; height:12px;
+  background:var(--saffron);
+  border-radius:50%;
+  position:fixed;
+  pointer-events:none;
+  z-index:99999;
+  transition:transform 0.15s ease;
+  mix-blend-mode:difference;
+}
+
+/* The larger ring that lags behind */
+.cursor-ring {
+  width:36px; height:36px;
+  border:1.5px solid var(--saffron);
+  border-radius:50%;
+  position:fixed;
+  pointer-events:none;
+  z-index:99998;
+  transition:all 0.12s ease;
+  opacity:0.6;
+}

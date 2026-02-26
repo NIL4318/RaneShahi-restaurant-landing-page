@@ -1,0 +1,192 @@
+/* css/menu.css */
+.menu-section {
+  padding:120px 64px;
+  background:var(--dark); position:relative; overflow:hidden;
+}
+/* Subtle red glow in corner */
+.menu-section::before {
+  content:''; position:absolute;
+  top:-200px; right:-200px;
+  width:600px; height:600px;
+  background:radial-gradient(circle,rgba(232,66,10,0.06) 0%,transparent 70%);
+  pointer-events:none;
+}
+.menu-inner { max-width:1200px; margin:0 auto; }
+
+/* ---- Tab navigation ---- */
+.menu-tabs {
+  display:flex; gap:0;
+  margin-bottom:60px;
+  border-bottom:1px solid rgba(245,166,35,0.12);
+  overflow-x:auto;
+}
+.menu-tab {
+  padding:14px 28px;
+  background:none; border:none;
+  color:var(--text-dim);
+  font-family:'Nunito',sans-serif;
+  font-size:0.82rem; font-weight:700;
+  letter-spacing:2px; text-transform:uppercase;
+  cursor:pointer; position:relative;
+  transition:color 0.3s; white-space:nowrap;
+}
+/* Active indicator line */
+.menu-tab::after {
+  content:''; position:absolute;
+  bottom:-1px; left:0; right:0;
+  height:2px;
+  background:linear-gradient(90deg,var(--fire),var(--saffron));
+  transform:scaleX(0); transition:transform 0.35s ease;
+}
+.menu-tab.active,
+.menu-tab:hover { color:var(--saffron); }
+.menu-tab.active::after { transform:scaleX(1); }
+
+/* Tab panels — hidden by default, shown when active */
+.menu-panel { display:none; }
+.menu-panel.active {
+  display:grid;
+  grid-template-columns:repeat(2,1fr);
+  gap:20px;
+}
+
+/* ---- 3D Menu Card ---- */
+.menu-card {
+  background:var(--dark-card);
+  border:1px solid rgba(245,166,35,0.07);
+  border-radius:var(--radius);
+  padding:20px;
+  display:flex; align-items:flex-start; gap:18px;
+  transition:all 0.4s ease;
+  position:relative; overflow:hidden;
+  /* CSS 3D context for tilt effect */
+  transform-style:preserve-3d;
+}
+/* Gold shimmer on hover */
+.menu-card::before {
+  content:''; position:absolute; inset:0;
+  background:linear-gradient(135deg,rgba(245,166,35,0.05) 0%,transparent 60%);
+  opacity:0; transition:opacity 0.4s;
+}
+.menu-card:hover {
+  border-color:rgba(245,166,35,0.22);
+  box-shadow:0 20px 50px rgba(0,0,0,0.5),
+             0 0 0 1px rgba(245,166,35,0.08);
+}
+.menu-card:hover::before { opacity:1; }
+
+/* Veg / Non-veg indicator dot */
+.veg-dot {
+  width:14px; height:14px; flex-shrink:0; margin-top:3px;
+  border-radius:2px; position:relative;
+}
+.veg-dot::after {
+  content:''; position:absolute;
+  top:50%; left:50%; transform:translate(-50%,-50%);
+  width:6px; height:6px; border-radius:50%;
+}
+.veg-dot.veg    { border:1.5px solid var(--green-lt); }
+.veg-dot.veg::after    { background:var(--green-lt); }
+.veg-dot.nonveg { border:1.5px solid var(--fire); }
+/* Non-veg uses a triangle */
+.veg-dot.nonveg::after {
+  border-radius:0;
+  width:0; height:0;
+  background:none;
+  border-left:4px solid transparent;
+  border-right:4px solid transparent;
+  border-bottom:7px solid var(--fire);
+  transform:translate(-50%,-55%);
+}
+
+/* Dish Photo */
+.menu-img {
+  width:100px; height:100px; border-radius:4px;
+  overflow:hidden; flex-shrink:0;
+  box-shadow:0 8px 24px rgba(0,0,0,0.55);
+}
+.menu-img img { transition:transform 0.5s ease; }
+.menu-card:hover .menu-img img { transform:scale(1.1); }
+
+/* Text info */
+.menu-info { flex:1; }
+
+.menu-name-row { display:flex; align-items:center; gap:8px; flex-wrap:wrap; margin-bottom:5px; }
+
+.menu-name {
+  font-family:'DM Serif Display',serif;
+  font-size:1.05rem; color:var(--text-cream);
+}
+
+/* "Chef's Pick" / "Popular" badges */
+.menu-tag {
+  font-size:0.6rem; letter-spacing:1.5px;
+  text-transform:uppercase; padding:3px 10px;
+  border-radius:50px; font-weight:700; font-family:'Nunito',sans-serif;
+}
+.menu-tag.popular { background:rgba(232,66,10,0.15); color:var(--fire); }
+.menu-tag.chef    { background:rgba(245,166,35,0.1);  color:var(--saffron); }
+
+.menu-desc { font-size:0.8rem; color:var(--text-dim); line-height:1.6; margin-bottom:12px; }
+
+.menu-footer { display:flex; align-items:center; justify-content:space-between; }
+
+.menu-price {
+  font-family:'Yatra One',sans-serif;
+  font-size:1.2rem; color:var(--saffron);
+}
+
+/* Spice level 🌶 meter */
+.spice-meter { display:flex; gap:2px; }
+.spice-meter span { font-size:0.72rem; opacity:0.3; }
+.spice-meter span.hot { opacity:1; }
+
+/* ---- Signature Thali Feature ---- */
+.thali-feature {
+  margin-top:60px;
+  background:linear-gradient(135deg,rgba(232,66,10,0.07),rgba(245,166,35,0.04));
+  border:1px solid rgba(245,166,35,0.13);
+  border-radius:8px; padding:48px;
+  display:grid; grid-template-columns:1fr 1fr;
+  gap:60px; align-items:center;
+  position:relative; overflow:hidden;
+}
+/* Decorative emoji watermark */
+.thali-feature::after {
+  content:'🍽️'; position:absolute;
+  right:40px; bottom:-20px;
+  font-size:12rem; opacity:0.04; transform:rotate(-15deg);
+  pointer-events:none;
+}
+
+.thali-img {
+  height:340px; border-radius:var(--radius); overflow:hidden;
+  transform:perspective(800px) rotateY(8deg);
+  box-shadow:20px 20px 60px rgba(0,0,0,0.7);
+  transition:transform 0.6s ease;
+}
+.thali-img:hover { transform:perspective(800px) rotateY(0deg); }
+
+.thali-title {
+  font-family:'Yatra One',sans-serif;
+  font-size:2.2rem; color:var(--text-cream); margin-bottom:16px;
+}
+.thali-title span { color:var(--saffron); }
+
+.thali-desc { color:var(--text-dim); font-size:0.9rem; line-height:1.8; margin-bottom:20px; }
+
+.thali-items { list-style:none; display:flex; flex-direction:column; gap:10px; margin-bottom:24px; }
+.thali-items li {
+  display:flex; align-items:center; gap:12px;
+  font-size:0.88rem; color:var(--text-dim);
+}
+.thali-items li::before { content:'◈'; color:var(--saffron); font-size:0.7rem; flex-shrink:0; }
+
+.thali-price {
+  font-family:'Yatra One',sans-serif;
+  font-size:2rem; color:var(--saffron); margin-bottom:24px;
+}
+.thali-price small {
+  font-family:'Nunito',sans-serif;
+  font-size:0.82rem; color:var(--text-dim); font-weight:400;
+}

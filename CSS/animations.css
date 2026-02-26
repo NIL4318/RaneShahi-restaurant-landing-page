@@ -1,0 +1,27 @@
+/* css/animations.css
+   
+   HOW SCROLL REVEAL WORKS:
+   1. Elements start invisible (opacity 0, moved down/sideways)
+   2. js/animations.js watches when they enter screen
+   3. When 10% visible → JS adds .up class
+   4. CSS transition plays automatically
+*/
+
+/* Base hidden state */
+.reveal {
+  opacity:0; transform:translateY(36px);
+  transition:opacity 0.8s ease, transform 0.8s ease;
+}
+.reveal-left {
+  opacity:0; transform:translateX(-40px);
+  transition:opacity 0.8s ease, transform 0.8s ease;
+}
+.reveal-right {
+  opacity:0; transform:translateX(40px);
+  transition:opacity 0.8s ease, transform 0.8s ease;
+}
+
+/* Visible state — JS adds .up */
+.reveal.up       { opacity:1; transform:translateY(0); }
+.reveal-left.up  { opacity:1; transform:translateX(0); }
+.reveal-right.up { opacity:1; transform:translateX(0); }

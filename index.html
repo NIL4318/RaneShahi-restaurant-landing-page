@@ -1,0 +1,902 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Raneshahi Restaurant — Achara, Sindhudurg</title>
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Yatra+One&family=DM+Serif+Display:ital@0;1&family=Nunito:wght@300;400;600;700&display=swap" rel="stylesheet"/>
+
+  <!-- CSS Files — ORDER MATTERS -->
+  <link rel="stylesheet" href="css/variables.css"/>
+  <link rel="stylesheet" href="css/base.css"/>
+  <link rel="stylesheet" href="css/cursor.css"/>
+  <link rel="stylesheet" href="css/navbar.css"/>
+  <link rel="stylesheet" href="css/hero.css"/>
+  <link rel="stylesheet" href="css/stats.css"/>
+  <link rel="stylesheet" href="css/story.css"/>
+  <link rel="stylesheet" href="css/menu.css"/>
+  <link rel="stylesheet" href="css/gallery.css"/>
+  <link rel="stylesheet" href="css/ambiance.css"/>
+  <link rel="stylesheet" href="css/reviews.css"/>
+  <link rel="stylesheet" href="css/contact.css"/>
+  <link rel="stylesheet" href="css/footer.css"/>
+  <link rel="stylesheet" href="css/animations.css"/>
+  <link rel="stylesheet" href="css/responsive.css"/>
+</head>
+<body>
+
+  <!-- Custom Cursor (hidden on mobile) -->
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-ring" id="cursorRing"></div>
+
+  <!-- Floating Spice Particles Canvas -->
+  <div class="spice-canvas" id="spiceCanvas"></div>
+
+  <!-- =====================================================
+       NAVBAR
+  ===================================================== -->
+  <nav class="navbar" id="navbar">
+    <a href="#home" class="nav-logo">रणेशाही<span>.</span></a>
+
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#story">Our Story</a></li>
+      <li><a href="#menu">Menu</a></li>
+      <li><a href="#gallery">Gallery</a></li>
+      <li><a href="#ambiance">Ambiance</a></li>
+      <li><a href="#reviews">Reviews</a></li>
+      <li><a href="#contact" class="nav-book">Reserve a Table</a></li>
+    </ul>
+
+    <div class="hamburger" id="hamburger">
+      <span></span><span></span><span></span>
+    </div>
+  </nav>
+
+
+  <!-- =====================================================
+       HERO
+  ===================================================== -->
+  <section id="home" class="hero">
+    <!-- Background: Replace url in hero.css with your own photo -->
+    <div class="hero-bg"></div>
+    <!-- Glowing fire orb effect -->
+    <div class="hero-orb"></div>
+
+    <div class="hero-content">
+      <div class="hero-badge">🔥 Authentic Malvani &amp; Konkan Cuisine</div>
+
+      <h1 class="hero-title">
+        <span class="fire-word">Raneshahi</span>
+        Restaurant
+      </h1>
+
+      <p class="hero-subtitle">जेवणात प्रेम, स्वादात महाराष्ट्र</p>
+      <p class="hero-loc">Achara · <span>Sindhudurg</span> · Maharashtra</p>
+
+      <div class="hero-btns">
+        <a href="#menu" class="btn-fire">🔥 Explore Menu</a>
+        <a href="#contact" class="btn-ghost">🍽️ Reserve a Table</a>
+      </div>
+    </div>
+
+    <div class="scroll-cue">
+      <div class="scroll-wheel"></div>
+      <span>Scroll</span>
+    </div>
+  </section>
+
+
+  <!-- =====================================================
+       STATS STRIP
+  ===================================================== -->
+  <div class="stats-strip reveal">
+    <div class="stat-item">
+      <div class="stat-number" data-target="15">0</div>
+      <div class="stat-suffix">+</div>
+      <div class="stat-label">Years of Flavour</div>
+    </div>
+    <div class="stat-item">
+      <div class="stat-number" data-target="40">0</div>
+      <div class="stat-suffix">+</div>
+      <div class="stat-label">Signature Dishes</div>
+    </div>
+    <div class="stat-item">
+      <div class="stat-number" data-target="4.6">0</div>
+      <div class="stat-suffix">★</div>
+      <div class="stat-label">Google Rating</div>
+    </div>
+    <div class="stat-item">
+      <div class="stat-number" data-target="100">0</div>
+      <div class="stat-suffix">%</div>
+      <div class="stat-label">Fresh Daily Catch</div>
+    </div>
+  </div>
+
+
+  <!-- =====================================================
+       OUR STORY
+  ===================================================== -->
+  <section id="story" class="story">
+    <div class="story-grid">
+
+      <!-- Left: Images -->
+      <div class="story-img-wrap reveal-left">
+        <div class="story-flame">🔥</div>
+        <div class="story-img-3d">
+          <!--
+            REPLACE WITH YOUR PHOTO:
+            <img src="images/kitchen.jpg" alt="Our Kitchen"/>
+            Current: dark moody Malvani cooking shot
+          -->
+          <img
+            src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=800&q=90"
+            alt="Malvani Cooking"/>
+        </div>
+        <!-- Small accent image -->
+        <div class="story-img-accent">
+          <!--
+            REPLACE WITH YOUR PHOTO:
+            <img src="images/spices.jpg" alt="Spices"/>
+          -->
+          <img
+            src="https://images.unsplash.com/photo-1606914501449-5a96b6ce24ca?w=400&q=85"
+            alt="Malvani Spices"/>
+        </div>
+      </div>
+
+      <!-- Right: Text -->
+      <div class="story-text reveal-right">
+        <p class="section-tag">Our Legacy</p>
+        <h2 class="section-title">Born from the<br/>Heart of Konkan</h2>
+
+        <blockquote class="story-quote">
+          "Where the Arabian Sea meets the Sahyadri hills, every dish carries the spirit of Achara's soil."
+        </blockquote>
+
+        <p>Raneshahi Restaurant has been the pride of Achara village for over 15 years. Founded with a passion for preserving authentic Malvani flavours, we bring you the most honest and soulful coastal Maharashtrian cuisine — made with home-ground spices, coconut-fresh gravies, and the day's finest catch from local fishermen.</p>
+
+        <p>Every dish is a tribute to the Konkan coast — from fiery Sol Kadhi that cools the soul, to crispy Bombil fry that crackles with the sea's own salt, to slow-cooked crab masala that demands you slow down and savour every bite.</p>
+
+        <div class="story-highlights">
+          <div class="highlight">
+            <div class="highlight-icon">🦞</div>
+            <div class="highlight-val">Daily Fresh</div>
+            <div class="highlight-lbl">Seafood</div>
+          </div>
+          <div class="highlight">
+            <div class="highlight-icon">🌶️</div>
+            <div class="highlight-val">Home-Ground</div>
+            <div class="highlight-lbl">Malvani Masala</div>
+          </div>
+          <div class="highlight">
+            <div class="highlight-icon">🥥</div>
+            <div class="highlight-val">Fresh</div>
+            <div class="highlight-lbl">Coconut Gravy</div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+
+  <!-- =====================================================
+       MENU
+  ===================================================== -->
+  <section id="menu" class="menu-section">
+    <div class="menu-inner">
+
+      <div class="reveal">
+        <p class="section-tag">What We Serve</p>
+        <h2 class="section-title">The Raneshahi Menu</h2>
+      </div>
+
+      <!-- Tab buttons -->
+      <div class="menu-tabs reveal">
+        <button class="menu-tab active" data-panel="seafood">🦞 Seafood</button>
+        <button class="menu-tab" data-panel="chicken">🍗 Chicken &amp; Mutton</button>
+        <button class="menu-tab" data-panel="veg">🥦 Vegetarian</button>
+        <button class="menu-tab" data-panel="drinks">🥤 Drinks</button>
+      </div>
+
+      <!-- ── SEAFOOD ── -->
+      <div class="menu-panel active" id="panel-seafood">
+
+        <div class="menu-card">
+          <div class="veg-dot nonveg"></div>
+          <div class="menu-img">
+            <!--
+              REPLACE: <img src="images/surmai-fry.jpg" alt="Surmai Fry"/>
+              This is a real dark moody fish fry shot
+            -->
+            <img src="https://images.unsplash.com/photo-1519984388953-d2406bc725e1?w=300&q=85" alt="Surmai Tawa Fry"/>
+          </div>
+          <div class="menu-info">
+            <div class="menu-name-row">
+              <span class="menu-name">Surmai Tawa Fry</span>
+              <span class="menu-tag chef">Chef's Pick</span>
+            </div>
+            <p class="menu-desc">King fish marinated in home-made Malvani masala, shallow-fried on tawa with a crispy rawa crust</p>
+            <div class="menu-footer">
+              <span class="menu-price">₹320</span>
+              <span class="spice-meter"><span class="hot">🌶</span><span class="hot">🌶</span><span>🌶</span></span>
+            </div>
+          </div>
+        </div>
+
+        <div class="menu-card">
+          <div class="veg-dot nonveg"></div>
+          <div class="menu-img">
+            <!-- REPLACE: <img src="images/crab-masala.jpg" alt="Crab Masala"/> -->
+            <img src="https://images.unsplash.com/photo-1569050467447-ce54b3bbc37d?w=300&q=85" alt="Khekda Masala"/>
+          </div>
+          <div class="menu-info">
+            <div class="menu-name-row">
+              <span class="menu-name">Khekda Masala</span>
+              <span class="menu-tag popular">Popular</span>
+            </div>
+            <p class="menu-desc">Fresh crab slow-cooked in coconut milk, kokum &amp; fiery Malvani masala</p>
+            <div class="menu-footer">
+              <span class="menu-price">₹480</span>
+              <span class="spice-meter"><span class="hot">🌶</span><span class="hot">🌶</span><span class="hot">🌶</span></span>
+            </div>
+          </div>
+        </div>
+
+        <div class="menu-card">
+          <div class="veg-dot nonveg"></div>
+          <div class="menu-img">
+            <!-- REPLACE: <img src="images/bombil-fry.jpg" alt="Bombil Fry"/> -->
+            <img src="https://images.unsplash.com/photo-1559847844-5315695dadae?w=300&q=85" alt="Bombil Fry"/>
+          </div>
+          <div class="menu-info">
+            <div class="menu-name-row">
+              <span class="menu-name">Bombil Fry</span>
+            </div>
+            <p class="menu-desc">The legendary Konkan Bombay duck — battered in spiced rawa, deep-fried to golden perfection</p>
+            <div class="menu-footer">
+              <span class="menu-price">₹220</span>
+              <span class="spice-meter"><span class="hot">🌶</span><span class="hot">🌶</span><span>🌶</span></span>
+            </div>
+          </div>
+        </div>
+
+        <div class="menu-card">
+          <div class="veg-dot nonveg"></div>
+          <div class="menu-img">
+            <!-- REPLACE: <img src="images/tisrya.jpg" alt="Tisrya Masala"/> -->
+            <img src="https://images.unsplash.com/photo-1625943553852-781c6dd46faa?w=300&q=85" alt="Tisrya Masala"/>
+          </div>
+          <div class="menu-info">
+            <div class="menu-name-row">
+              <span class="menu-name">Tisrya Masala</span>
+            </div>
+            <p class="menu-desc">Fresh clams tossed with coconut, ginger-garlic &amp; red chillies — served with rice bhakri</p>
+            <div class="menu-footer">
+              <span class="menu-price">₹260</span>
+              <span class="spice-meter"><span class="hot">🌶</span><span class="hot">🌶</span><span>🌶</span></span>
+            </div>
+          </div>
+        </div>
+
+        <div class="menu-card">
+          <div class="veg-dot nonveg"></div>
+          <div class="menu-img">
+            <!-- REPLACE: <img src="images/prawn-masala.jpg" alt="Kolambi Masala"/> -->
+            <img src="https://images.unsplash.com/photo-1565557623262-b51c2513a641?w=300&q=85" alt="Kolambi Masala"/>
+          </div>
+          <div class="menu-info">
+            <div class="menu-name-row">
+              <span class="menu-name">Kolambi Masala</span>
+              <span class="menu-tag popular">Popular</span>
+            </div>
+            <p class="menu-desc">Juicy prawns in rich coconut-onion gravy with authentic Malvani masala</p>
+            <div class="menu-footer">
+              <span class="menu-price">₹380</span>
+              <span class="spice-meter"><span class="hot">🌶</span><span class="hot">🌶</span><span class="hot">🌶</span></span>
+            </div>
+          </div>
+        </div>
+
+        <div class="menu-card">
+          <div class="veg-dot nonveg"></div>
+          <div class="menu-img">
+            <!-- REPLACE: <img src="images/pomfret-curry.jpg" alt="Paplet Curry"/> -->
+            <img src="https://images.unsplash.com/photo-1512058564366-18510be2db19?w=300&q=85" alt="Paplet Curry"/>
+          </div>
+          <div class="menu-info">
+            <div class="menu-name-row">
+              <span class="menu-name">Paplet (Pomfret) Curry</span>
+            </div>
+            <p class="menu-desc">Whole pomfret in luscious kokum-coconut gravy with freshly ground spices</p>
+            <div class="menu-footer">
+              <span class="menu-price">₹420</span>
+              <span class="spice-meter"><span class="hot">🌶</span><span class="hot">🌶</span><span>🌶</span></span>
+            </div>
+          </div>
+        </div>
+
+      </div><!-- end #panel-seafood -->
+
+      <!-- ── CHICKEN & MUTTON ── -->
+      <div class="menu-panel" id="panel-chicken">
+
+        <div class="menu-card">
+          <div class="veg-dot nonveg"></div>
+          <div class="menu-img">
+            <!-- REPLACE: <img src="images/komdi-vade.jpg" alt="Komdi Vade"/> -->
+            <img src="https://images.unsplash.com/photo-1603360946369-dc9bb6258143?w=300&q=85" alt="Komdi Vade"/>
+          </div>
+          <div class="menu-info">
+            <div class="menu-name-row">
+              <span class="menu-name">Komdi Vade</span>
+              <span class="menu-tag chef">Chef's Pick</span>
+            </div>
+            <p class="menu-desc">Malvani chicken masala curry served with crispy multigrain puris — the iconic Konkan combo</p>
+            <div class="menu-footer">
+              <span class="menu-price">₹320</span>
+              <span class="spice-meter"><span class="hot">🌶</span><span class="hot">🌶</span><span class="hot">🌶</span></span>
+            </div>
+          </div>
+        </div>
+
+        <div class="menu-card">
+          <div class="veg-dot nonveg"></div>
+          <div class="menu-img">
+            <!-- REPLACE: <img src="images/chicken-sagoti.jpg" alt="Chicken Sagoti"/> -->
+            <img src="https://images.unsplash.com/photo-1545247181-516773cae754?w=300&q=85" alt="Chicken Sagoti"/>
+          </div>
+          <div class="menu-info">
+            <div class="menu-name-row">
+              <span class="menu-name">Chicken Sagoti</span>
+            </div>
+            <p class="menu-desc">Free-range chicken in a dark, aromatic Malvani coconut gravy — rustic and deeply flavourful</p>
+            <div class="menu-footer">
+              <span class="menu-price">₹290</span>
+              <span class="spice-meter"><span class="hot">🌶</span><span class="hot">🌶</span><span>🌶</span></span>
+            </div>
+          </div>
+        </div>
+
+        <div class="menu-card">
+          <div class="veg-dot nonveg"></div>
+          <div class="menu-img">
+            <!-- REPLACE: <img src="images/mutton-kolhapuri.jpg" alt="Mutton Kolhapuri"/> -->
+            <img src="https://images.unsplash.com/photo-1631292784640-2b24be784d5d?w=300&q=85" alt="Mutton Kolhapuri"/>
+          </div>
+          <div class="menu-info">
+            <div class="menu-name-row">
+              <span class="menu-name">Mutton Kolhapuri</span>
+              <span class="menu-tag popular">Popular</span>
+            </div>
+            <p class="menu-desc">Fiery slow-cooked mutton with Kolhapuri spice blend — bold, intense, unforgettable</p>
+            <div class="menu-footer">
+              <span class="menu-price">₹380</span>
+              <span class="spice-meter"><span class="hot">🌶</span><span class="hot">🌶</span><span class="hot">🌶</span></span>
+            </div>
+          </div>
+        </div>
+
+        <div class="menu-card">
+          <div class="veg-dot nonveg"></div>
+          <div class="menu-img">
+            <!-- REPLACE: <img src="images/chicken-biryani.jpg" alt="Malvani Biryani"/> -->
+            <img src="https://images.unsplash.com/photo-1563379926898-05f4575a45d8?w=300&q=85" alt="Malvani Chicken Biryani"/>
+          </div>
+          <div class="menu-info">
+            <div class="menu-name-row">
+              <span class="menu-name">Malvani Chicken Biryani</span>
+            </div>
+            <p class="menu-desc">Fragrant basmati layered with Malvani spiced chicken, fried onions and fresh herbs</p>
+            <div class="menu-footer">
+              <span class="menu-price">₹340</span>
+              <span class="spice-meter"><span class="hot">🌶</span><span class="hot">🌶</span><span>🌶</span></span>
+            </div>
+          </div>
+        </div>
+
+      </div><!-- end #panel-chicken -->
+
+      <!-- ── VEG ── -->
+      <div class="menu-panel" id="panel-veg">
+
+        <div class="menu-card">
+          <div class="veg-dot veg"></div>
+          <div class="menu-img">
+            <!-- REPLACE: <img src="images/usal.jpg" alt="Malvani Usal"/> -->
+            <img src="https://images.unsplash.com/photo-1574484284002-952d92456975?w=300&q=85" alt="Malvani Usal"/>
+          </div>
+          <div class="menu-info">
+            <div class="menu-name-row">
+              <span class="menu-name">Malvani Usal</span>
+            </div>
+            <p class="menu-desc">Sprouted legume curry in fresh coconut gravy — a beloved Konkani comfort dish</p>
+            <div class="menu-footer">
+              <span class="menu-price">₹160</span>
+              <span class="spice-meter"><span class="hot">🌶</span><span>🌶</span><span>🌶</span></span>
+            </div>
+          </div>
+        </div>
+
+        <div class="menu-card">
+          <div class="veg-dot veg"></div>
+          <div class="menu-img">
+            <!-- REPLACE: <img src="images/veg-thali.jpg" alt="Veg Thali"/> -->
+            <img src="https://images.unsplash.com/photo-1585937421612-70a008356fbe?w=300&q=85" alt="Veg Thali"/>
+          </div>
+          <div class="menu-info">
+            <div class="menu-name-row">
+              <span class="menu-name">Veg Thali</span>
+              <span class="menu-tag popular">Popular</span>
+            </div>
+            <p class="menu-desc">Usal, dal, sabji, rice bhakri, chapati, papad, pickle &amp; Sol Kadhi</p>
+            <div class="menu-footer">
+              <span class="menu-price">₹220</span>
+              <span class="spice-meter"><span class="hot">🌶</span><span>🌶</span><span>🌶</span></span>
+            </div>
+          </div>
+        </div>
+
+        <div class="menu-card">
+          <div class="veg-dot veg"></div>
+          <div class="menu-img">
+            <!-- REPLACE: <img src="images/puran-poli.jpg" alt="Puran Poli"/> -->
+            <img src="https://images.unsplash.com/photo-1631452180519-c014fe946bc7?w=300&q=85" alt="Puran Poli"/>
+          </div>
+          <div class="menu-info">
+            <div class="menu-name-row">
+              <span class="menu-name">Puran Poli</span>
+            </div>
+            <p class="menu-desc">Sweet flatbread stuffed with jaggery-lentil filling, served with warm ghee</p>
+            <div class="menu-footer">
+              <span class="menu-price">₹90</span>
+              <span class="spice-meter"><span>🌶</span><span>🌶</span><span>🌶</span></span>
+            </div>
+          </div>
+        </div>
+
+        <div class="menu-card">
+          <div class="veg-dot veg"></div>
+          <div class="menu-img">
+            <!-- REPLACE: <img src="images/kothimbir-wadi.jpg" alt="Kothimbir Wadi"/> -->
+            <img src="https://images.unsplash.com/photo-1589301760014-d929f3979dbc?w=300&q=85" alt="Kothimbir Wadi"/>
+          </div>
+          <div class="menu-info">
+            <div class="menu-name-row">
+              <span class="menu-name">Kothimbir Wadi</span>
+            </div>
+            <p class="menu-desc">Crispy coriander fritters — the perfect Konkan snack, spiced and shallow-fried golden</p>
+            <div class="menu-footer">
+              <span class="menu-price">₹120</span>
+              <span class="spice-meter"><span class="hot">🌶</span><span class="hot">🌶</span><span>🌶</span></span>
+            </div>
+          </div>
+        </div>
+
+      </div><!-- end #panel-veg -->
+
+      <!-- ── DRINKS ── -->
+      <div class="menu-panel" id="panel-drinks">
+
+        <div class="menu-card">
+          <div class="veg-dot veg"></div>
+          <div class="menu-img">
+            <!-- REPLACE: <img src="images/sol-kadhi.jpg" alt="Sol Kadhi"/> -->
+            <img src="https://images.unsplash.com/photo-1497534446932-c925b458314e?w=300&q=85" alt="Sol Kadhi"/>
+          </div>
+          <div class="menu-info">
+            <div class="menu-name-row">
+              <span class="menu-name">Sol Kadhi</span>
+              <span class="menu-tag chef">Must Try</span>
+            </div>
+            <p class="menu-desc">Pink coconut-kokum cooler — the soul of Malvani cuisine. Tangy, cooling, divine</p>
+            <div class="menu-footer">
+              <span class="menu-price">₹80</span>
+              <span class="spice-meter"><span>🌶</span><span>🌶</span><span>🌶</span></span>
+            </div>
+          </div>
+        </div>
+
+        <div class="menu-card">
+          <div class="veg-dot veg"></div>
+          <div class="menu-img">
+            <!-- REPLACE: <img src="images/coconut-water.jpg" alt="Coconut Water"/> -->
+            <img src="https://images.unsplash.com/photo-1513558161293-cdaf765ed2fd?w=300&q=85" alt="Fresh Coconut Water"/>
+          </div>
+          <div class="menu-info">
+            <div class="menu-name-row">
+              <span class="menu-name">Fresh Coconut Water</span>
+            </div>
+            <p class="menu-desc">Straight from the Konkan grove to your table — ice-cold, pure and refreshing</p>
+            <div class="menu-footer">
+              <span class="menu-price">₹60</span>
+              <span class="spice-meter"><span>🌶</span><span>🌶</span><span>🌶</span></span>
+            </div>
+          </div>
+        </div>
+
+        <div class="menu-card">
+          <div class="veg-dot veg"></div>
+          <div class="menu-img">
+            <!-- REPLACE: <img src="images/lassi.jpg" alt="Sweet Lassi"/> -->
+            <img src="https://images.unsplash.com/photo-1571091718767-18b5b1457add?w=300&q=85" alt="Sweet Lassi"/>
+          </div>
+          <div class="menu-info">
+            <div class="menu-name-row">
+              <span class="menu-name">Sweet Lassi</span>
+            </div>
+            <p class="menu-desc">Thick buffalo-milk yoghurt with sugar and rose — cool relief after spicy food</p>
+            <div class="menu-footer">
+              <span class="menu-price">₹90</span>
+              <span class="spice-meter"><span>🌶</span><span>🌶</span><span>🌶</span></span>
+            </div>
+          </div>
+        </div>
+
+        <div class="menu-card">
+          <div class="veg-dot veg"></div>
+          <div class="menu-img">
+            <!-- REPLACE: <img src="images/chaas.jpg" alt="Masala Chaas"/> -->
+            <img src="https://images.unsplash.com/photo-1556679343-c7306c1976bc?w=300&q=85" alt="Masala Chaas"/>
+          </div>
+          <div class="menu-info">
+            <div class="menu-name-row">
+              <span class="menu-name">Masala Chaas</span>
+            </div>
+            <p class="menu-desc">Spiced buttermilk with jeera, mint and ginger — the classic Maharashtrian digestive</p>
+            <div class="menu-footer">
+              <span class="menu-price">₹60</span>
+              <span class="spice-meter"><span>🌶</span><span>🌶</span><span>🌶</span></span>
+            </div>
+          </div>
+        </div>
+
+      </div><!-- end #panel-drinks -->
+
+      <!-- SIGNATURE THALI FEATURE -->
+      <div class="thali-feature reveal">
+        <div class="thali-img">
+          <!--
+            REPLACE: <img src="images/raneshahi-thali.jpg" alt="Raneshahi Thali"/>
+            This shot: full Indian thali spread — dark and dramatic
+          -->
+          <img
+            src="https://images.unsplash.com/photo-1546833999-b9f581a1996d?w=900&q=90"
+            alt="Raneshahi Masachya Thali"/>
+        </div>
+        <div class="thali-text">
+          <p class="section-tag">Our Signature</p>
+          <h3 class="thali-title">Raneshahi <span>Masachya</span> Thali</h3>
+          <p class="thali-desc">The complete Malvani experience on one gleaming steel plate. Everything you need, nothing you don't.</p>
+          <ul class="thali-items">
+            <li>Surmai / Pomfret Tawa Fry (1 piece)</li>
+            <li>Fish Kalvan (Coconut Gravy)</li>
+            <li>Steamed Rice + Rice Bhakri</li>
+            <li>Sol Kadhi + Green Salad</li>
+            <li>Pickle + Papad + Kokamwati</li>
+          </ul>
+          <div class="thali-price">₹380 <small>/ person · unlimited rice &amp; bhakri</small></div>
+          <a href="#contact" class="btn-fire">Reserve Your Thali</a>
+        </div>
+      </div>
+
+    </div><!-- .menu-inner -->
+  </section>
+
+
+  <!-- =====================================================
+       GALLERY
+  ===================================================== -->
+  <section id="gallery" class="gallery-section">
+    <div class="gallery-inner">
+      <div class="reveal" style="text-align:center;">
+        <p class="section-tag">Visual Feast</p>
+        <h2 class="section-title">A Taste Before You Taste</h2>
+      </div>
+
+      <div class="gallery-grid">
+
+        <!-- Large item — spans 2 rows -->
+        <div class="g-item g-large">
+          <!--
+            REPLACE: <img src="images/gallery-thali.jpg" alt="Raneshahi Thali">
+            Moody overhead thali shot
+          -->
+          <img src="https://images.unsplash.com/photo-1565557623262-b51c2513a641?w=900&q=90" alt="Raneshahi Thali"/>
+          <div class="g-overlay"><span class="g-label">🍽️ Raneshahi Thali</span></div>
+        </div>
+
+        <div class="g-item">
+          <!-- REPLACE: <img src="images/gallery-crab.jpg" alt="Crab Masala"> -->
+          <img src="https://images.unsplash.com/photo-1569050467447-ce54b3bbc37d?w=600&q=85" alt="Khekda Masala"/>
+          <div class="g-overlay"><span class="g-label">🦀 Khekda Masala</span></div>
+        </div>
+
+        <div class="g-item">
+          <!-- REPLACE: <img src="images/gallery-spices.jpg" alt="Malvani Spices"> -->
+          <img src="https://images.unsplash.com/photo-1606914501449-5a96b6ce24ca?w=600&q=85" alt="Malvani Masala"/>
+          <div class="g-overlay"><span class="g-label">🌶️ Malvani Masala</span></div>
+        </div>
+
+        <div class="g-item">
+          <!-- REPLACE: <img src="images/gallery-prawn.jpg" alt="Prawn Masala"> -->
+          <img src="https://images.unsplash.com/photo-1604909052434-1ad7cac88aca?w=600&q=85" alt="Kolambi Masala"/>
+          <div class="g-overlay"><span class="g-label">🦐 Kolambi Masala</span></div>
+        </div>
+
+        <!-- Wide item — spans 2 columns -->
+        <div class="g-item g-wide">
+          <!-- REPLACE: <img src="images/gallery-kitchen.jpg" alt="Live Kitchen"> -->
+          <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=900&q=90" alt="Kitchen"/>
+          <div class="g-overlay"><span class="g-label">🔥 Live Kitchen</span></div>
+        </div>
+
+        <div class="g-item">
+          <!-- REPLACE: <img src="images/gallery-sol-kadhi.jpg" alt="Sol Kadhi"> -->
+          <img src="https://images.unsplash.com/photo-1497534446932-c925b458314e?w=600&q=85" alt="Sol Kadhi"/>
+          <div class="g-overlay"><span class="g-label">🥛 Sol Kadhi</span></div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- =====================================================
+       AMBIANCE
+  ===================================================== -->
+  <section id="ambiance" class="ambiance">
+    <div class="ambiance-inner">
+      <div class="reveal" style="text-align:center;">
+        <p class="section-tag">The Experience</p>
+        <h2 class="section-title">Dine Like Royalty</h2>
+        <p class="section-sub">More than a meal — a complete sensory experience rooted in Konkan warmth</p>
+      </div>
+
+      <div class="ambiance-grid reveal">
+        <div class="ambiance-card">
+          <!-- REPLACE: <img src="images/interior.jpg" alt="Interior"> -->
+          <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=700&q=85" alt="Warm Interiors"/>
+          <div class="ambiance-overlay"></div>
+          <div class="ambiance-text">
+            <h3>Warm Interiors</h3>
+            <p>Traditional wooden décor meets modern comfort — earthy, cozy and inviting</p>
+          </div>
+        </div>
+        <div class="ambiance-card">
+          <!-- REPLACE: <img src="images/live-kitchen.jpg" alt="Open Kitchen"> -->
+          <img src="https://images.unsplash.com/photo-1470337458703-46ad1756a187?w=700&q=85" alt="Live Kitchen"/>
+          <div class="ambiance-overlay"></div>
+          <div class="ambiance-text">
+            <h3>Live Kitchen</h3>
+            <p>Watch our chefs work the tawa — the sizzle, the aroma, the performance</p>
+          </div>
+        </div>
+        <div class="ambiance-card">
+          <!-- REPLACE: <img src="images/family.jpg" alt="Family Dining"> -->
+          <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=700&q=85" alt="Family Dining"/>
+          <div class="ambiance-overlay"></div>
+          <div class="ambiance-text">
+            <h3>Family First</h3>
+            <p>Large tables, cheerful staff — perfect for families, groups and celebrations</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- =====================================================
+       REVIEWS — Infinite auto-scroll
+  ===================================================== -->
+  <section id="reviews" class="reviews-section">
+    <div class="reviews-inner">
+      <div class="reveal" style="text-align:center;">
+        <p class="section-tag">Guest Stories</p>
+        <h2 class="section-title">What Our Guests Say</h2>
+      </div>
+    </div>
+
+    <div class="reviews-track-wrap">
+      <div class="reviews-track" id="reviewsTrack">
+        <!-- Cards duplicated for infinite loop effect -->
+        <div class="review-card"><div class="review-stars">★★★★★</div><p class="review-text">"Best Malvani food I've ever had outside Malvan itself. The Surmai fry was perfectly crispy, the Sol Kadhi was absolutely divine. A must-visit in Achara!"</p><div class="review-author"><div class="review-avatar">🧑</div><div><div class="review-name">Rahul P.</div><div class="review-loc">Mumbai · Google Review</div></div></div></div>
+        <div class="review-card"><div class="review-stars">★★★★★</div><p class="review-text">"Came here after Jamdul Resort and were blown away. The Khekda Masala with rice bhakri is life-changing. Authentic, fresh, and full of love."</p><div class="review-author"><div class="review-avatar">👩</div><div><div class="review-name">Priti S.</div><div class="review-loc">Pune · Google Review</div></div></div></div>
+        <div class="review-card"><div class="review-stars">★★★★★</div><p class="review-text">"The Komdi Vade here is unmatched. We drove 40km just to eat here again on our second trip. The staff is warm and the portions are very generous!"</p><div class="review-author"><div class="review-avatar">👨</div><div><div class="review-name">Sanjay K.</div><div class="review-loc">Nashik · Google Review</div></div></div></div>
+        <div class="review-card"><div class="review-stars">★★★★★</div><p class="review-text">"Found this gem by asking locals. The fish thali is incredible value — everything fresh, perfectly spiced and beautifully served. Will be back!"</p><div class="review-author"><div class="review-avatar">🧕</div><div><div class="review-name">Deepa M.</div><div class="review-loc">Kolhapur · Google Review</div></div></div></div>
+        <div class="review-card"><div class="review-stars">★★★★★</div><p class="review-text">"Tisrya masala with sol kadhi and rice bhakri — this is what Konkan food is all about! Simple, honest, soulful. Raneshahi is the real deal."</p><div class="review-author"><div class="review-avatar">👴</div><div><div class="review-name">Mohan R.</div><div class="review-loc">Navi Mumbai · Google Review</div></div></div></div>
+        <div class="review-card"><div class="review-stars">★★★★☆</div><p class="review-text">"Great food and very friendly service. The Bombil fry disappeared in minutes. A little spicy but that is exactly how it should be! Absolutely loved it."</p><div class="review-author"><div class="review-avatar">👩‍🦱</div><div><div class="review-name">Kavita N.</div><div class="review-loc">Bangalore · Google Review</div></div></div></div>
+        <!-- Duplicated for seamless loop -->
+        <div class="review-card"><div class="review-stars">★★★★★</div><p class="review-text">"Best Malvani food I've ever had outside Malvan itself. The Surmai fry was perfectly crispy, the Sol Kadhi was absolutely divine. A must-visit in Achara!"</p><div class="review-author"><div class="review-avatar">🧑</div><div><div class="review-name">Rahul P.</div><div class="review-loc">Mumbai · Google Review</div></div></div></div>
+        <div class="review-card"><div class="review-stars">★★★★★</div><p class="review-text">"Came here after Jamdul Resort and were blown away. The Khekda Masala with rice bhakri is life-changing. Authentic, fresh, and full of love."</p><div class="review-author"><div class="review-avatar">👩</div><div><div class="review-name">Priti S.</div><div class="review-loc">Pune · Google Review</div></div></div></div>
+        <div class="review-card"><div class="review-stars">★★★★★</div><p class="review-text">"The Komdi Vade here is unmatched. We drove 40km just to eat here again on our second trip. The staff is warm and the portions are very generous!"</p><div class="review-author"><div class="review-avatar">👨</div><div><div class="review-name">Sanjay K.</div><div class="review-loc">Nashik · Google Review</div></div></div></div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- =====================================================
+       CONTACT & RESERVATION
+  ===================================================== -->
+  <section id="contact" class="contact-section">
+    <div class="contact-inner">
+
+      <!-- Left column -->
+      <div class="contact-left reveal-left">
+        <p class="section-tag">Find Us</p>
+        <h2 class="contact-title">Come, <span>Eat,</span><br/>Be Happy.</h2>
+        <p class="contact-sub">Walk in for lunch or dinner, or reserve your table to guarantee a spot — with a Sol Kadhi waiting.</p>
+
+        <div class="info-card">
+          <div class="info-icon">📍</div>
+          <div class="info-body">
+            <span class="info-label">Address</span>
+            <span class="info-val">Achara Village, Taluka Kankavli,<br/>Sindhudurg, Maharashtra 416602</span>
+          </div>
+        </div>
+        <div class="info-card">
+          <div class="info-icon">📞</div>
+          <div class="info-body">
+            <span class="info-label">Phone</span>
+            <span class="info-val">+91 99XXX XXXXX</span>
+          </div>
+        </div>
+        <div class="info-card">
+          <div class="info-icon">🕐</div>
+          <div class="info-body">
+            <span class="info-label">Hours</span>
+            <span class="info-val">Lunch: 11:00 AM – 3:30 PM<br/>Dinner: 7:00 PM – 10:30 PM</span>
+          </div>
+        </div>
+        <div class="info-card">
+          <div class="info-icon">🚗</div>
+          <div class="info-body">
+            <span class="info-label">Getting Here</span>
+            <span class="info-val">22 km from Malvan · 8 km from Kankavli station</span>
+          </div>
+        </div>
+
+        <!--
+          GOOGLE MAPS:
+          1. Go to maps.google.com
+          2. Search "Achara Village Sindhudurg Maharashtra"
+          3. Share > Embed a map > Copy iframe
+          4. Replace the iframe below with your code
+        -->
+        <div class="map-wrap">
+          <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d30402.0!2d73.5!3d16.22!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bc0025a7f9a1c37%3A0xd5e3be9f2df98a4!2sAchara%2C%20Maharashtra!5e0!3m2!1sen!2sin!4v1700000000000"
+            allowfullscreen="" loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade">
+          </iframe>
+        </div>
+      </div>
+
+      <!-- Right column: Form -->
+      <div class="reveal-right">
+        <form class="res-form" id="resForm">
+          <h3>Reserve a Table</h3>
+          <p>Book your spot and we'll keep it ready with a Sol Kadhi waiting</p>
+
+          <div class="form-row">
+            <div class="form-grp">
+              <label for="name">Full Name *</label>
+              <input type="text" id="name" placeholder="Your name" required/>
+            </div>
+            <div class="form-grp">
+              <label for="phone">Phone Number *</label>
+              <input type="tel" id="phone" placeholder="+91 98765 43210" required/>
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-grp">
+              <label for="date">Date *</label>
+              <input type="date" id="date" required/>
+            </div>
+            <div class="form-grp">
+              <label for="time">Time *</label>
+              <select id="time" required>
+                <option value="">Select time</option>
+                <option>11:00 AM</option><option>12:00 PM</option>
+                <option>1:00 PM</option><option>2:00 PM</option>
+                <option>7:00 PM</option><option>8:00 PM</option><option>9:00 PM</option>
+              </select>
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-grp">
+              <label for="guests">Guests *</label>
+              <select id="guests" required>
+                <option value="">How many?</option>
+                <option>1</option><option>2</option><option>3</option>
+                <option>4</option><option>5</option><option>6</option><option>7+</option>
+              </select>
+            </div>
+            <div class="form-grp">
+              <label for="occasion">Occasion</label>
+              <select id="occasion">
+                <option value="Casual Dining">Casual Dining</option>
+                <option value="Family Lunch">Family Lunch</option>
+                <option value="Birthday">Birthday</option>
+                <option value="Anniversary">Anniversary</option>
+              </select>
+            </div>
+          </div>
+          <div class="form-grp">
+            <label for="message">Special Requests</label>
+            <textarea id="message" rows="3" placeholder="Dietary needs, seating preference, anything special?"></textarea>
+          </div>
+
+          <button type="submit" class="submit-btn" id="submitBtn">🔥 Confirm Reservation</button>
+          <p class="form-note">We'll call within 1 hour to confirm your table</p>
+        </form>
+      </div>
+
+    </div>
+  </section>
+
+
+  <!-- =====================================================
+       FOOTER
+  ===================================================== -->
+  <footer class="footer">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="footer-logo">रणेशाही Restaurant</div>
+        <p>Authentic Malvani and Konkan cuisine served with love in Achara, Sindhudurg. Every dish tells a story of the coast.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Menu</h4>
+        <ul>
+          <li><a href="#menu">Seafood</a></li>
+          <li><a href="#menu">Chicken &amp; Mutton</a></li>
+          <li><a href="#menu">Vegetarian</a></li>
+          <li><a href="#menu">Drinks &amp; Sol Kadhi</a></li>
+          <li><a href="#menu">Raneshahi Thali</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Visit</h4>
+        <ul>
+          <li><a href="#story">Our Story</a></li>
+          <li><a href="#gallery">Gallery</a></li>
+          <li><a href="#ambiance">Ambiance</a></li>
+          <li><a href="#reviews">Reviews</a></li>
+          <li><a href="#contact">Reserve Table</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Nearby</h4>
+        <ul>
+          <li><a href="#">Achara Beach</a></li>
+          <li><a href="#">Jamdul Resort</a></li>
+          <li><a href="#">Sindhudurg Fort</a></li>
+          <li><a href="#">Tarkarli Beach</a></li>
+          <li><a href="#">Kunkeshwar Temple</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2025 Raneshahi Restaurant, Achara, Sindhudurg. All rights reserved.</p>
+      <p class="footer-tagline">🔥 Made with fire &amp; love in Konkan</p>
+    </div>
+  </footer>
+
+  <!-- Toast notification container -->
+  <div id="toast-container"></div>
+
+  <!-- JS FILES — always at bottom, in dependency order -->
+  <script src="js/cursor.js"></script>
+  <script src="js/particles.js"></script>
+  <script src="js/navbar.js"></script>
+  <script src="js/menu-tabs.js"></script>
+  <script src="js/tilt.js"></script>
+  <script src="js/animations.js"></script>
+  <script src="js/stats-counter.js"></script>
+  <script src="js/form.js"></script>
+  <script src="js/toast.js"></script>
+
+</body>
+</html>

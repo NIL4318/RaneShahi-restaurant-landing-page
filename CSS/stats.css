@@ -1,0 +1,22 @@
+/* css/stats.css */
+.stats-strip {
+  display:grid; grid-template-columns:repeat(4,1fr);
+  border-top:1px solid rgba(245,166,35,0.1);
+  border-bottom:1px solid rgba(245,166,35,0.1);
+  background:rgba(245,166,35,0.03);
+}
+.stat-item {
+  padding:40px 30px; text-align:center;
+  border-right:1px solid rgba(245,166,35,0.08);
+  transition:background 0.35s;
+}
+.stat-item:last-child { border-right:none; }
+.stat-item:hover { background:rgba(245,166,35,0.06); }
+.stat-number {
+  font-family:'Yatra One',sans-serif; font-size:3rem;
+  color:var(--saffron); line-height:1;
+  text-shadow:0 0 20px rgba(245,166,35,0.3);
+  display:inline;
+}
+.stat-suffix { font-family:'Yatra One',sans-serif; font-size:2rem; color:var(--fire); display:inline; }
+.stat-label { font-size:0.78rem; letter-spacing:2px; text-transform:uppercase; color:var(--text-dim); margin-top:8px; }

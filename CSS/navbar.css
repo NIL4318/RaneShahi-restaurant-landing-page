@@ -1,0 +1,74 @@
+/* ================================================
+   css/navbar.css
+   Starts transparent over hero.
+   JS adds .scrolled class after 60px scroll.
+================================================ */
+
+.navbar {
+  position:fixed; top:0; left:0; right:0;
+  z-index:1000;
+  display:flex; align-items:center; justify-content:space-between;
+  padding:24px 64px;
+  transition:all 0.5s ease;
+  background:transparent;
+}
+
+.navbar.scrolled {
+  background:rgba(14,10,6,0.96);
+  backdrop-filter:blur(20px);
+  padding:16px 64px;
+  border-bottom:1px solid rgba(245,166,35,0.1);
+}
+
+/* Logo */
+.nav-logo {
+  font-family:'Yatra One', sans-serif;
+  font-size:1.6rem; color:var(--saffron);
+  letter-spacing:1px;
+  text-shadow:0 0 30px rgba(245,166,35,0.35);
+}
+.nav-logo span { color:var(--fire); }
+
+/* Links */
+.nav-links { list-style:none; display:flex; gap:36px; align-items:center; }
+
+.nav-links a {
+  color:var(--text-warm); font-size:0.88rem;
+  font-weight:600; letter-spacing:1.5px; text-transform:uppercase;
+  position:relative; transition:color 0.3s;
+}
+
+/* Animated gold underline */
+.nav-links a::after {
+  content:''; position:absolute;
+  bottom:-4px; left:0; width:0; height:1px;
+  background:var(--saffron);
+  transition:width 0.35s ease;
+}
+.nav-links a:hover { color:var(--saffron); }
+.nav-links a:hover::after { width:100%; }
+
+/* "Reserve" CTA button in nav */
+.nav-book {
+  background:linear-gradient(135deg, var(--fire), var(--crimson)) !important;
+  color:var(--text-cream) !important;
+  padding:10px 24px;
+  border-radius:4px;
+  font-size:0.82rem !important;
+  box-shadow:0 0 20px rgba(232,66,10,0.3);
+}
+.nav-book::after { display:none !important; }
+.nav-book:hover { transform:translateY(-2px); box-shadow:0 6px 30px rgba(232,66,10,0.5) !important; }
+
+/* Hamburger — hidden on desktop */
+.hamburger {
+  display:none; flex-direction:column; gap:5px; cursor:pointer; padding:4px;
+}
+.hamburger span {
+  display:block; width:24px; height:2px;
+  background:var(--saffron); border-radius:2px; transition:all 0.3s;
+}
+/* Animates to X when open */
+.hamburger.open span:nth-child(1) { transform:rotate(45deg) translate(5px,5px); }
+.hamburger.open span:nth-child(2) { opacity:0; }
+.hamburger.open span:nth-child(3) { transform:rotate(-45deg) translate(5px,-5px); }
